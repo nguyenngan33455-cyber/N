@@ -1,0 +1,53 @@
+{
+  "Planner": {
+    "status": "running",
+    "task": "m hay Tao mot sandbox đi",
+    "progress": 0,
+    "runtime": 0,
+    "logs": [
+      "[START] Agent Planner started: m hay Tao mot sandbox đi",
+      "Task: m hay Tao mot sandbox đi"
+    ],
+    "started_at": 1784357561.9491713
+  },
+  "Coder": {
+    "status": "idle",
+    "task": null,
+    "progress": 0,
+    "runtime": 0,
+    "logs": [],
+    "started_at": null
+  },
+  "Analyzer": {
+    "status": "idle",
+    "task": null,
+    "progress": 0,
+    "runtime": 0,
+    "logs": [],
+    "started_at": null
+  },
+  "Builder": {
+    "status": "idle",
+    "task": null,
+    "progress": 0,
+    "runtime": 0,
+    "logs": [],
+    "started_at": null
+  },
+  "Research": {
+    "status": "idle",
+    "task": null,
+    "progress": 0,
+    "runtime": 0,
+    "logs": [],
+    "started_at": null
+  },
+  "Translator": {
+    "status": "idle",
+    "task": null,
+    "progress": 0,
+    "runtime": 0,
+    "logs": [],
+    "started_at": null
+  }
+}

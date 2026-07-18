@@ -1,0 +1,66 @@
+# See https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+
+# compiled output
+dist
+tmp
+out-tsc
+*.tsbuildinfo
+.expo
+.expo-shared
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+
+# System Files
+.DS_Store
+Thumbs.db
+
+.cursor/rules/nx-rules.mdc
+.github/instructions/nx.instructions.md
+
+# Replit
+.cache/
+.local/
+
+# Telegram bot runtime data (contains API keys)
+telegram-bot/data/providers.json
+telegram-bot/data/logs.json
+telegram-bot/data/agents.json
+telegram-bot/data/settings.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OpenHands build artifacts
+OpenHands/node_modules/
+OpenHands/.venv/
+OpenHands/build/
+OpenHands/__pycache__/

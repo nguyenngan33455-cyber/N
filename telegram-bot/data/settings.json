@@ -1,0 +1,11 @@
+{
+  "default_provider": "eddeaef4",
+  "default_agent": "Planner",
+  "debug_mode": true,
+  "max_concurrent_agents": 3,
+  "workspace_path": "/home/runner/workspace/",
+  "skill_folder": "/home/runner/workspace/telegram-bot/skills",
+  "shell_access": true,
+  "browser_access": true,
+  "python_access": true
+}

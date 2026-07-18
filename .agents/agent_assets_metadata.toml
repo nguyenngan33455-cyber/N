@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "fp9tr4E8CVgLsPkZKUdGb"
+uri = "file://openhands-telegram-bot.zip"
+type = "unspecified"
+title = "OpenHands Telegram Bot — Source Code"

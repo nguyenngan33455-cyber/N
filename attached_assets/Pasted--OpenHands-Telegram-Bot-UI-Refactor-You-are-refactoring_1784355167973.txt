@@ -1,0 +1,320 @@
+# OpenHands Telegram Bot UI Refactor
+
+You are refactoring an existing OpenHands Telegram Bot.
+
+This is NOT a simple chatbot.
+This is a full AI Agent controller.
+
+Your goal is to redesign the Telegram interface to be modular, scalable, and production-ready.
+
+---
+
+# General Requirements
+
+* Use InlineKeyboardButton with callback_data.
+* Never use URL buttons unless the user explicitly requests external documentation.
+* Edit existing messages whenever possible instead of sending new messages.
+* Every menu must contain a Back button.
+* Keep menus clean and easy to navigate.
+* Avoid hardcoded values whenever possible.
+
+---
+
+# Main Menu
+
+Create a dashboard like this:
+
+🤖 OpenHands AI Agent
+
+Current Model:
+Current Provider:
+Workspace:
+Running Tasks:
+
+Buttons:
+
+🧠 Skills
+⚙ Providers
+🤖 Agents
+📂 Workspace
+📜 Logs
+🛠 Settings
+
+---
+
+# Skills Manager
+
+Current implementation is incomplete.
+
+Replace it with a real Skill Manager.
+
+Functions:
+
+📂 Installed Skills
+➕ Add Skill
+✏ Edit Skill
+🗑 Delete Skill
+🔄 Reload Skills
+
+Supported formats:
+
+.md
+.txt
+
+The user should be able to upload skill files directly from Telegram.
+
+Store them inside:
+
+/skills/
+
+Example:
+
+web-design.md
+game-modding.md
+geometry-dash.md
+unity.md
+reverse-engineering.md
+
+Skills must be loaded dynamically.
+
+Never hardcode skill names.
+
+---
+
+# Providers Manager
+
+Current implementation is also incomplete.
+
+Do NOT hardcode provider models.
+
+Allow users to create unlimited providers.
+
+Provider Form:
+
+Provider Name
+
+Base URL
+
+API Key
+
+Default Model
+
+Headers (optional)
+
+Temperature
+
+Max Tokens
+
+Buttons:
+
+Validate
+
+Save
+
+Delete
+
+---
+
+# Dynamic Model Loader
+
+If the provider supports model listing APIs,
+implement Refresh Models.
+
+Example:
+
+OpenRouter
+
+OpenAI
+
+Groq
+
+Together
+
+Fireworks
+
+etc.
+
+If automatic model listing is unavailable,
+allow manual model input.
+
+Never hardcode model names.
+
+---
+
+# Agent Manager
+
+Show every available agent.
+
+Example:
+
+Planner
+
+Coder
+
+Analyzer
+
+Builder
+
+Research
+
+Translator
+
+Custom Agents
+
+Each agent should have:
+
+Status
+
+Assigned Task
+
+Current Progress
+
+Runtime
+
+Buttons:
+
+Start
+
+Stop
+
+Restart
+
+Assign Task
+
+View Logs
+
+---
+
+# Workspace Manager
+
+Allow browsing project files.
+
+Functions:
+
+Browse folders
+
+Read files
+
+Create files
+
+Rename
+
+Delete
+
+Upload
+
+Download
+
+---
+
+# Build Manager
+
+Replace current placeholder.
+
+Features:
+
+New Build
+
+Build History
+
+Build Status
+
+Artifacts
+
+Download Build
+
+Retry Failed Build
+
+---
+
+# Logs
+
+Improve current logs.
+
+Allow:
+
+Filter by Level
+
+Filter by Category
+
+Search
+
+Export Logs
+
+Clear Logs
+
+Live Auto Refresh
+
+---
+
+# Settings
+
+Move all settings here.
+
+Examples:
+
+Default Provider
+
+Default Agent
+
+Theme
+
+Debug Mode
+
+Max Concurrent Agents
+
+Telegram Settings
+
+Workspace Path
+
+Skill Folder
+
+Shell Access
+
+Browser Access
+
+Python Access
+
+---
+
+# UI
+
+Use Telegram editMessageText and editMessageReplyMarkup whenever possible.
+
+Avoid creating many messages.
+
+Menus should behave like an application.
+
+---
+
+# Code Quality
+
+Refactor duplicated code.
+
+Split menus into reusable functions.
+
+Separate:
+
+handlers/
+
+menus/
+
+services/
+
+providers/
+
+skills/
+
+agents/
+
+utils/
+
+No duplicated Telegram keyboard code.
+
+Everything should be modular.
+
+---
+
+# Goal
+
+Transform this Telegram bot into a complete AI Agent Control Center capable of managing providers, skills, agents, projects, builds, logs, and workspace from Telegram with a clean, scalable architecture.
